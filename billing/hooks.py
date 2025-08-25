@@ -5,6 +5,11 @@ app_description = "Billing"
 app_email = "kumarpraveen97917@gmail.com"
 app_license = "mit"
 
+
+doctype_js = {
+    "Sales": "public/js/sales.js"
+}
+
 # Apps
 # ------------------
 
